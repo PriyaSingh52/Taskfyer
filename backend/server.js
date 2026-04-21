@@ -18,7 +18,7 @@ const app = express();
 // List of allowed origins (production + localhost for development)
 const allowedOrigins = [
   process.env.CLIENT_URL,       // Your production frontend URL (e.g., https://taskfyer.vercel.app)
-  'http://localhost:3000'       // Localhost for development
+  'https://taskfyer.vercel.app'       // Localhost for development
 ];
 
 app.use(
